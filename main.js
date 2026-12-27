@@ -234,12 +234,12 @@
   const trailSection = document.querySelector("[data-image-trail]");
   const trailLayer = document.getElementById("image-trail-layer");
   const trailImages = [
-    "assets/service-analytics.jpg",
-    "assets/service-paidmedia.jpg",
-    "assets/service-creative.jpg",
-    "assets/cta-comedy.jpg",
-    "assets/step-meet.jpg",
-    "assets/step-pdf.jpg",
+    "service-analytics.jpg",
+    "service-paidmedia.jpg",
+    "service-creative.jpg",
+    "cta-comedy.jpg",
+    "step-meet.jpg",
+    "step-pdf.jpg",
   ];
 
   if (trailSection && trailLayer && !prefersReducedMotion && window.matchMedia("(hover: hover)").matches) {
@@ -403,8 +403,8 @@
       e.preventDefault();
       const customNote = waInput.value.trim();
       const message = customNote
-        ? `Hi Numbursmatter! Here's what I'm looking for: "${customNote}". Can we arrange a Google Meet and discuss a custom Price PDF?`
-        : "Hi Numbursmatter! I'd love to book a Google Meet to discuss my marketing needs and get a custom Price PDF.";
+        ? `Hi Numbursmatter! Here's what I'm looking for: "${customNote}". I'd love to discuss my business requirements and explore how we can work together. Looking forward to connecting!`
+        : "Hi Numbursmatter! I came across your website and I'm interested in your marketing services. I'd love to discuss my business requirements and explore how we can work together. Looking forward to connecting!";
       const url = `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
       window.open(url, "_blank", "noopener,noreferrer");
     });
